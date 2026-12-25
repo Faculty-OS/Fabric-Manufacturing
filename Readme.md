@@ -1,9 +1,11 @@
+
 # Fabric Manufacturing
 
-Academic repository and study materials for Fabric Manufacturing <br>
-> Course Title: Fabric Manufacturing <br>
-> Course Code: FE 253-0723, FE 254-0723 <br>
-> Credit: 3.0 <br>
+Academic repository and study materials for Fabric Manufacturing 
+
+> Course Title: Fabric Manufacturing 
+> Course Code: FE 253-0723, FE 254-0723 
+> Credit: 3.0 
 > Part: B
 
 | [![develop-with-arnob](<https://img.shields.io/badge/Maintained%20by-Arnob%20Mahmud-1f425f.svg?style=plastic&logo=visual-studio-code&logoColor=007ACC&labelColor=c3c4d5&color=193507>)](https://github.com/ArnobMahmud/) |
@@ -23,22 +25,23 @@ The repository is partitioned into focused directories reflecting core academic 
 
 This collection provides textile engineering students and course instructors with direct access to curriculum blueprints and study materials required throughout the academic term.
 
-|<img src= https://github.com/user-attachments/assets/dfc1be9b-90e7-4862-b934-8abcc0339f5f>|<img src= https://github.com/user-attachments/assets/67d0d949-19e9-4195-852b-368dcaf065a9>|<img src= https://github.com/user-attachments/assets/777c836d-d308-44b2-95dc-85d637f10bc4>|
-|:------ |:------| :----|
-|<img src= https://github.com/user-attachments/assets/8cd6a91d-0901-470f-b0a1-7db36b63f339>|<img src= https://github.com/user-attachments/assets/09889aa3-85fd-45e9-8f3e-0dfe8c91d38c>|<img src= https://github.com/user-attachments/assets/22f9661e-11a8-476d-83d7-02cf322812da>|
-|<img src= https://github.com/user-attachments/assets/1d3f8758-3508-4244-8793-e23240c412b8>|<img src= https://github.com/user-attachments/assets/918cd547-ae30-4f99-a3f1-2a3f3eb2de1a>|<img src= https://github.com/user-attachments/assets/91ae4e88-5f62-4b9e-a1cd-6d8913f01c8f>|
+|  |  |  |
+| :- | :- | :- |
+|  |  |  |
+|  |  |  |
 
 ## 📑 Course Materials
 
-- [Chapter 1 - General Terms Related to Knitting Technology](<https://github.com/Faculty-OS/Fabric-Manufacturing/tree/master/Chapters/Chapter%201>)
-- [Chapter 2 - Mechanical Principles of Knitting Technology](<https://github.com/Faculty-OS/Fabric-Manufacturing/tree/master/Chapters/Chapter%202>)
-- [Chapter 3 - Knitting Machines](<https://github.com/Faculty-OS/Fabric-Manufacturing/tree/master/Chapters/Chapter%203>)
-- [Chapter 4 - Weft Knitted Structures](<https://github.com/Faculty-OS/Fabric-Manufacturing/tree/master/Chapters/Chapter%204>)
-- [Chapter 5 - Held, Tuck &amp; Miss Loops](<https://github.com/Faculty-OS/Fabric-Manufacturing/tree/master/Chapters/Chapter%205>)
-- [Chapter 6 - Quantitative Aptitude](<https://github.com/Faculty-OS/Fabric-Manufacturing/tree/master/Chapters/Chapter%206>)
-- [Chapter 7 - Single Jersey Derivatives](<https://github.com/Faculty-OS/Fabric-Manufacturing/tree/master/Chapters/Chapter%207>)
-- [Chapter 8 - Introduction to Warp Knitting](<https://github.com/Faculty-OS/Fabric-Manufacturing/tree/master/Chapters/Chapter%208>)
-- [Chapter 9 - Lapping Diagram](<https://github.com/Faculty-OS/Fabric-Manufacturing/tree/master/Chapters/Chapter%209>)
+- [Chapter 1 - General Terms Related to Knitting Technology](<https://github.com/Faculty-OS/Fabric-Manufacturing/tree/master/Chapters/Chapter%2001>)
+- [Chapter 2 - Mechanical Principles of Knitting Technology](<https://github.com/Faculty-OS/Fabric-Manufacturing/tree/master/Chapters/Chapter%2002>)
+- [Chapter 3 - Knitting Machines](<https://github.com/Faculty-OS/Fabric-Manufacturing/tree/master/Chapters/Chapter%2003>)
+- [Chapter 4 - Weft Knitted Structures](<https://github.com/Faculty-OS/Fabric-Manufacturing/tree/master/Chapters/Chapter%2004>)
+- [Chapter 5 - Held, Tuck &amp; Miss Loops](<https://github.com/Faculty-OS/Fabric-Manufacturing/tree/master/Chapters/Chapter%2005>)
+- [Chapter 6 - Single Jersey Derivatives](<https://github.com/Faculty-OS/Fabric-Manufacturing/tree/master/Chapters/Chapter%2006>)
+- [Chapter 7 - Quantitative Aptitude](<https://github.com/Faculty-OS/Fabric-Manufacturing/tree/master/Chapters/Chapter%2007>)
+- [Chapter 8 - Knitted Fabric Faults](<https://github.com/Faculty-OS/Fabric-Manufacturing/tree/master/Chapters/Chapter%2008>)
+- [Chapter 9 - Introduction to Warp Knitting](<https://github.com/Faculty-OS/Fabric-Manufacturing/tree/master/Chapters/Chapter%2009>)
+- [Chapter 10 - Lapping Diagram](<https://github.com/Faculty-OS/Fabric-Manufacturing/tree/master/Chapters/Chapter%20010>)
 
 ## ✨ Key Features
 
@@ -61,8 +64,9 @@ git clone https://github.com/Faculty-OS/Fabric-Manufacturing/.git
 
 ```
 
-<code>Files Excluded</code> from Version Control 
-``` gitignore
+<code>Files Excluded</code> from Version Control
+
+```gitignore
 
 *.docx
 *.pptx
@@ -91,14 +95,16 @@ Term Question/
 │   ├── Chapter 4
 │   │   └── Weft Knitted Structure.pdf
 │   ├── Chapter 5
-│   │   └── Held, Tuck, Miss Loop.pdf
+│   │   └── Basic Stitches.pdf
 │   ├── Chapter 6
-│   │   └── Quantitative Aptitude.pdf
-│   ├── Chapter 7 
 │   │   └── Single Jersey Derivatives.pdf
+│   ├── Chapter 7 
+│   │   └── Quantitative Aptitude.pdf
 │   ├── Chapter 8
+│   │   └── Knitted Fabric Faults.pdf
+│   ├── Chapter 9
 │   │   └── Introduction to Warp Knitting.pdf
-│   └── Chapter 9
+│   └── Chapter 10
 │       └── Pattern Mechanism, Chain Link, Lapping Movement & Diagram.pdf
 ├── Job Sheet
 │   ├── 01 Study on Layout Plan.pdf
